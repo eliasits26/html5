@@ -7,3 +7,4 @@
  - Ülesanne 5 []
  - Ülesanne 6 [x]
  - Ülesanne 7 [x]
+[Ava minu HTML-i harjutused](https://eliasits26.github.io/html5/)
